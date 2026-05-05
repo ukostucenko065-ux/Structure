@@ -1,0 +1,103 @@
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    line-height: 1.8;
+    margin: 0;
+    padding: 10px;
+    background-color: #f0f0f0; 
+}
+header {
+    width: 100%;
+    background-color: #ffffff;
+    border: 2px solid #333; 
+    padding: 20px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    text-align: center;
+}
+nav {
+    width: 20%;
+    float: left;
+    background-color: #ffffff;
+    border: 2px solid #333;
+    padding: 15px;
+    min-height: 1200px; 
+    box-sizing: border-box;
+}
+main {
+    width: 58%; 
+    float: left;
+    margin: 0 1%; 
+    background-color: #ffffff;
+    border: 2px solid #333;
+    padding: 20px;
+    box-sizing: border-box;
+}
+aside {
+    width: 20%;
+    float: left;
+    background-color: #ffffff;
+    border: 2px solid #333;
+    padding: 15px;
+    min-height: 1200px;
+    box-sizing: border-box;
+}
+article {
+    border: 1px dashed #777; 
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: #fafafa;
+}
+footer {
+    clear: both; 
+    width: 100%;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 15px;
+    box-sizing: border-box;
+}
+h2 {
+    background-color: #eeeeee;
+    padding: 8px;
+    border-bottom: 2px solid #d32f2f;
+    margin-top: 0;
+}
+.main-banner {
+    width: 100%;
+    border: 1px solid #333;
+    margin-bottom: 15px;
+}
+.imgright {
+    float: right;
+    width: 280px;
+    margin-left: 20px;
+    border: 1px solid #333;
+    padding: 10px;
+    background: #fff;
+    text-align: center;
+}
+.imgright img { width: 100%; }
+.button-container { display: flex; flex-direction: column; gap: 15px; margin-top: 15px; }
+.btn-custom { text-decoration: none; font-size: 16px; border: 3px solid blue; color: blue; background-color: yellow; padding: 10px; display: block; text-align: center; }
+.btn-glass { text-decoration: none; color: #333; padding: 10px; background: rgba(255,255,255,0.5); border: 1px solid #ccc; display: block; text-align: center; border-radius: 10px; }
+.btn-neon { text-decoration: none; color: #00d2ff; padding: 10px; border: 2px solid #00d2ff; display: block; text-align: center; text-transform: uppercase; }
+.btn-retro { text-decoration: none; color: white; padding: 10px; background-color: #2ecc71; border-bottom: 4px solid #27ae60; display: block; text-align: center; }
+.button-89 { text-decoration: none; border: 2px solid #333; padding: 10px; display: block; text-align: center; color: #333; }
+.btn-minimal { text-decoration: none; color: #333; font-weight: bold; display: block; text-align: center; padding: 10px; }
+.fixed-back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #d32f2f;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 24px;
+    border: 2px solid white;
+}

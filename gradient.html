@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gradient</title>
+    <style>
+        body {
+            background-color: lightblue;
+        }
+        p {
+            font-size: 1in;
+            color: orange;
+            background: linear-gradient(red, orange, yellow, green, blue, indigo, violet);
+        }
+        div {
+            width: 300px;
+            height: 300px;
+            margin: 20px;
+            float: left;
+        }
+    </style>
+</head>
+<body>
+    <p>Ми вивчаємо градієнти</p>
+
+    <div style="background: linear-gradient(45deg, yellow 50%, blue 50%);"></div>
+    <div style="background: linear-gradient(180deg, green 25%, yellow 50%, red 75%);"></div>
+    <div style="background: linear-gradient(90deg, cyan 0%, magenta 100%); width: 450px;"></div>
+    <div style="background: linear-gradient(360deg, orange 10%, yellow 90%);"></div>
+    <div style="background: linear-gradient(to right, purple 0% 50%, white 50% 100%);"></div>
+    <div style="background: radial-gradient(yellow, blue);"></div>
+    <div style="background: radial-gradient(circle at 75px 75px, yellow 30%, blue 100%);"></div>
+    <div style="background: radial-gradient(circle at 225px 75px, pink 20%, purple 80%);"></div>
+    <div style="background: radial-gradient(circle at 150px 150px, lime 30%, green 30%); border-radius: 20%;"></div>
+    <div style="background: radial-gradient(circle at 0px 150px, red 30%, yellow 30%); border-radius: 50%;"></div>
+    <div style="background: radial-gradient(circle, white 0%, black 100%); border-radius: 50%;"></div>
+    <div style="background: conic-gradient(red, yellow, green, blue, red);"></div>
+    <div style="background: conic-gradient(from 45deg, orange, white, green, orange);"></div>
+    <div style="background: conic-gradient(at 150px 150px, cyan 0% 25%, gold 25% 50%, navy 50% 75%, grey 75%);"></div>
+    <div style="background: conic-gradient(red 0%, orange 20%, yellow 40%, green 60%, blue 80%, violet 100%);"></div>
+    <div style="background: repeating-linear-gradient(45deg, black 0px, black 10px, white 10px, white 20px);"></div>
+    <div style="background: repeating-linear-gradient(to bottom, orange 0% 10%, blue 10% 20%);"></div>
+    <div style="background: repeating-linear-gradient(90deg, red 0 15px, yellow 15px 30px);"></div>
+    <div style="background: repeating-radial-gradient(circle, red 0% 5%, white 5% 10%);"></div>
+    <div style="background: repeating-radial-gradient(circle at center, green 0 20px, yellow 20px 40px);"></div>
+    <div style="background: repeating-conic-gradient(blue 0deg 20deg, white 20deg 40deg);"></div>
+    <div style="background: linear-gradient(217deg, rgba(255,0,0,0.8), rgba(255,0,0,0) 70%),
+                linear-gradient(127deg, rgba(0,255,0,0.8), rgba(0,255,0,0) 70%),
+                linear-gradient(336deg, rgba(0,0,255,0.8), rgba(0,0,255,0) 70%);"></div>
+    <div style="background: radial-gradient(circle at center, rgba(255,255,0,0.5), transparent),
+                linear-gradient(45deg, blue, red);"></div>
+    <div style="background: conic-gradient(from 0deg at 50% 50%, red, orange, yellow, green, blue, purple, red);"></div>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC&family=Rubik+Bubbles&display=swap');
+body {
+    background-color: lightblue;
+}
+p {
+    font-family: "Rubik Bubbles", system-ui;
+    text-align: center;
+    font-size: 5vw;
+    color: palevioletred;
+}
+ul, ol {
+    color: darkred;
+    font-size: 24px;
+}
+.ul1 li {
+    padding-left: 20px;
+}
+
+ol {
+    margin-left: 75px;
+}
+@counter-style emoji {
+    system: cyclic;
+    symbols: 👨‍💻 👩‍💻 🎓 📜 💻 ⌨️ 🖱️ 🖥️ 🕹️ 🔌 🔋;
+    suffix: " ";
+}
+.emoj {
+    list-style: emoji;
+}
+.ul2 li::marker {
+    color: blue;
+    font-size: 1.2em;
+}
+ul li {
+    background-color: yellow;
+}

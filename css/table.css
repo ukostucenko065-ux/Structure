@@ -1,0 +1,49 @@
+body{
+    background-color: lightcyan;
+}
+p{
+    font-size: 50px;
+    background-color: salmon;
+    color: blueviolet;
+    font-family: cursive;
+    text-align: center;
+}
+table{
+    font-size: 24px;
+    border: 5px double blueviolet;
+    width: 50%;
+    border-collapse: separate;
+    margin: auto;
+}
+th, td{
+    border: 1px solid purple;
+    width: 25%;
+    height: 1cm;
+}
+tr:hover{
+    background-color: lightslategray;
+}
+td:hover{
+    background-image: url(https://media4.giphy.com/media/QapLqPPy2DEiCiQeJX/giphy.gif);
+    font-weight: bold;
+    text-align: center;
+    color: green;
+    text-transform: uppercase;
+    font-size: 1.1em;
+}
+tr:nth-child(even){
+    background-color: antiquewhite;
+}
+tr:nth-child(odd){
+    background-color: lightpink;
+}
+.spcell{
+    border: 2px dashed red;
+    text-align: right;
+    vertical-align: bottom;
+}
+caption{
+    background: linear-gradient(to right, red, yellow);
+    font-size: 30px;
+    text-transform: uppercase;
+}
